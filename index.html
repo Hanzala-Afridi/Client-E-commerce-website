@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Masks_And_Shine</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">Masks_And_Shine</div>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#products" class="nav-link">Products</a></li>
+          <li><a href="#reviews" class="nav-link">Reviews</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li><a href="https://wa.me/923711020877?text=Hi%20I%20want%20to%20order%20this%20product" target="_blank" class="nav-link order-btn">Order Now</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1>Welcome to Masks_And_Shine</h1>
+        <p>Discover Premium Quality Products</p>
+      </div>
+      <div class="slider-container">
+        <div class="slider">
+          <div class="slide">
+            <img src="./pics/Product3.jpg" alt="Product 1">
+          </div>
+          <div class="slide">
+            <img src="./pics/Product2.jpg" alt="Product 2">
+          </div>
+          <div class="slide">
+            <img src="./pics/Product1.jpg" alt="Product 3">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="products-section">
+      <div class="container">
+        <h2>Our Products</h2>
+        <div class="products-grid">
+          <div class="product-card">
+            <img src="./pics/Product1.jpg" alt="Product 1">
+            <h3>Venus Dream Luxury Perfume</h3>
+            <p>A classy and long-lasting luxury fragrance crafted with soft floral and fresh musky notes. Perfect for daily use and special occasions, giving you a premium and elegant presence all day.</p>
+            <div class="product-footer">
+              <span class="old-price">Rs. 2200</span>
+              <span class="new-price">Rs. 2000</span>
+              <span class="discount-badge">09% OFF</span>
+              <a href="https://wa.me/923711020877?text=Hi%20I%20want%20to%20order%20this%20product" target="_blank" class="order-button">Order Now</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <img src="./pics/Product2.jpg" alt="Product 2">
+            <h3>Soft Scent Signature Perfume</h3>
+            <p>A sweet, refreshing, and captivating signature scent designed to boost confidence. Its long-lasting formula keeps you fresh throughout the day—perfect for office, casual outings, and evening wear.</p>
+            <div class="product-footer">
+              <span class="old-price">Rs. 2200</span>
+              <span class="new-price">Rs. 2000</span>
+              <span class="discount-badge">09% OFF</span>
+
+              <a href="https://wa.me/923711020877?text=Hi%20I%20want%20to%20order%20this%20product" target="_blank" class="order-button">Order Now</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <img src="./pics/Product3.jpg" alt="Product 3">
+            <h3>K & Shine – Body Mist Duo (Big & Small)</h3>
+            <p>A premium daily-wear body mist duo featuring refreshing floral and fruity notes. Long-lasting, soft, and skin-friendly—ideal for everyday freshness, travel, and gifting.</p>
+            <div class="product-footer">
+              <span class="small-price">Small Bottle: Rs. 750</span>
+              <span class="new-price">Big Bottle: Rs. 1500</span>
+              <a href="https://wa.me/923711020877?text=Hi%20I%20want%20to%20order%20this%20product" target="_blank" class="order-button">Order Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="reviews-section">
+  <div class="container">
+    <h2>Customer Reviews</h2>
+
+    <!-- Review Form - Updated to match JavaScript -->
+    <div class="review-form">
+      <h3>Submit Your Review</h3>
+      <input type="text" id="reviewerName" placeholder="Your Name" required>
+      <textarea id="reviewText" rows="4" placeholder="Write your review..." required></textarea>
+      <label for="reviewRating">Rating:</label>
+      <select id="reviewRating">
+        <option value="5">★★★★★</option>
+        <option value="4">★★★★</option>
+        <option value="3">★★★</option>
+        <option value="2">★★</option>
+        <option value="1">★</option>
+      </select>
+      <button id="submitReview" type="button">Submit Review</button>
+    </div>
+    
+    <!-- Reviews Grid - Updated to match JavaScript -->
+    <div class="reviews-grid" id="reviewsGrid">
+      <div class="review-card">
+        <div class="stars">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+        <p class="review-text">"Amazing quality products! The delivery was fast and the customer service was excellent. Highly recommended!"</p>
+        <h4 class="reviewer-name">Sarah Ahmed</h4>
+      </div>
+    </div>
+  </div>
+</section>
+    
+
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <h2>Contact Us</h2>
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fab fa-whatsapp"></i>
+            <h3>WhatsApp</h3>
+            <p>+923711020877</p>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <h3>Email</h3>
+            <p>abeermlk780@gmail.com</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Masks_And_Shine</h3>
+            <p>Your trusted online shopping destination</p>
+          </div>
+          <div class="footer-section">
+            <h3>Contact Info</h3>
+            <p><i class="fas fa-phone"></i> +923711020877</p>
+            <p><i class="fas fa-envelope"></i> abeermlk780@gmail.com</p>
+          </div>
+          <div class="footer-section">
+            <h3>Follow Us</h3>
+            <div class="social-icons">
+              <a href="https://www.tiktok.com" target="_blank"><i class="fab fa-tiktok"></i></a>
+              <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+              <a href="https://wa.me/923711020877" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Masks_And_Shine. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
